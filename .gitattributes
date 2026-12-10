@@ -1,0 +1,2 @@
+# Published credential contexts are immutable (certificates rely on their exact meaning): keep their bytes exact.
+credentials/** -text
