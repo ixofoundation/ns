@@ -1,0 +1,246 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://w3id.org/ixo/credentials/contribution/v1"
+  ],
+  "id": "urn:uuid:4563af85-453f-b7ff-c2b2-047956e40ebe",
+  "type": ["VerifiableCredential", "ContributionCertificate"],
+  "name": "Contribution certificate: IXO World AG, Solutioneer training on the Yoma Impacts Exchange",
+  "description": "IXO World AG provided Solutioneer training on the Yoma Impacts Exchange to the IXO Solutions Engineer Certification Work Package, as implementing partner (lead), under the UNICEF South Africa contract PO 43450556, feeding contract indicators D3 and D5 and D6, as of 30 November 2026. Signed off by IXO Management (IXO World AG). The indicator figures belong to the programme; this certifies the contribution, not the figures.",
+  "issuer": {
+    "id": "did:ixo:entity:5884e9e2c624cb8a38bde74225215ee8",
+    "name": "Yoma Impacts Exchange"
+  },
+  "validFrom": "2026-12-11T09:00:00.000+00:00",
+  "validUntil": "2027-12-31T23:59:59+02:00",
+  "dateCreated": "2026-12-11T09:01:00.000Z",
+  "credentialStatus": {
+    "id": "https://vfs.ixo.earth/public/user:ixo1m62q04udsz35p36uqxtenzf4n5gc7ccn8yzzcc/status/unicef-contribution/revocation-1.vc.jwt#0",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "0",
+    "statusListCredential": "https://vfs.ixo.earth/public/user:ixo1m62q04udsz35p36uqxtenzf4n5gc7ccn8yzzcc/status/unicef-contribution/revocation-1.vc.jwt"
+  },
+  "credentialSchema": {
+    "id": "https://vfs.ixo.earth/public/cid/bafkreidsqcm4ekuurr4zsjdt53vmictgmhwmhfv6o5z32ks5tnckr52psa",
+    "type": "JsonSchema"
+  },
+  "credentialSubject": {
+    "id": "did:ixo:entity:974859026ec68eb271bdec572925e100",
+    "type": "Contributor",
+    "name": "IXO World AG",
+    "contribution": {
+      "type": "Contribution",
+      "name": "Solutioneer training on the Yoma Impacts Exchange",
+      "description": "Designed and ran the training: its outputs as Task forms, the Task collections youth submit to, onboarding of youth agents, and reviewers who evaluate each submission.",
+      "kind": "training",
+      "role": "implementing_partner",
+      "degree": "lead",
+      "claimType": "contribution",
+      "scope": {
+        "kind": "initiative",
+        "ref": "Solutioneers"
+      },
+      "contract": "UNICEF South Africa PO 43450556",
+      "series": "yie-contribution:ixo:initiative:solutioneers",
+      "issue": 1,
+      "asOf": "2026-11-30T23:59:59+02:00",
+      "network": "mainnet",
+      "workPackage": [
+        {
+          "id": "did:ixo:entity:706b8dc3e7c9a995dae97658845efd65",
+          "type": ["project"],
+          "name": "IXO Solutions Engineer Certification",
+          "commitment": [
+            {
+              "type": "Commitment",
+              "code": "portal-project",
+              "name": "Partner project set up on the Yoma Impacts Portal",
+              "status": "delivered",
+              "evidenceCount": 4
+            },
+            {
+              "type": "Commitment",
+              "code": "work-packages",
+              "name": "Work Packages and Task forms with evidence requirements",
+              "status": "delivered",
+              "evidenceCount": 65
+            },
+            {
+              "type": "Commitment",
+              "code": "agent-onboarding",
+              "name": "Youth agent onboarding and approval",
+              "status": "delivered",
+              "evidenceCount": 12
+            },
+            {
+              "type": "Commitment",
+              "code": "task-collections",
+              "name": "Task collections opened",
+              "status": "delivered",
+              "evidenceCount": 55
+            },
+            {
+              "type": "Commitment",
+              "code": "evaluation",
+              "name": "Evaluation and approval set up, including automated checks",
+              "status": "delivered",
+              "evidenceCount": 5
+            },
+            {
+              "type": "Commitment",
+              "code": "payouts",
+              "name": "Payouts and treasury set up",
+              "status": "in_progress",
+              "evidenceCount": 0
+            },
+            {
+              "type": "Commitment",
+              "code": "delivery-support",
+              "name": "Project management and delivery support",
+              "status": "delivered",
+              "evidenceCount": 1
+            },
+            {
+              "type": "Commitment",
+              "code": "enablement",
+              "name": "Enablement material: guides, roles and checklists",
+              "status": "in_progress",
+              "evidenceCount": 0
+            }
+          ],
+          "enabled": {
+            "approvedTasks": 452,
+            "pendingTasks": 54,
+            "youthAgents": 14,
+            "payouts": []
+          }
+        }
+      ],
+      "indicator": [
+        {
+          "type": "Indicator",
+          "code": "D3",
+          "name": "Impact opportunities completed and verified",
+          "countingRule": "D3-approved-tasks-v2",
+          "figure": 452,
+          "unit": "approved Tasks",
+          "figureStatus": "counted",
+          "pathway": "Youth agents who joined the training completed its Task outputs; each approved training Task is one completed and verified opportunity.",
+          "collectionsCounted": 55,
+          "collectionsBasis": "The Solutioneer training's Task collections; onboarding, payment and staff collections are left out."
+        },
+        {
+          "type": "Indicator",
+          "code": "D5",
+          "name": "Funds flowed",
+          "countingRule": "D5-funds-flowed-v1",
+          "figure": 12660,
+          "unit": "USDC",
+          "figureStatus": "counted",
+          "pathway": "Solutioneers were paid for approved work: 23 approval payouts settled on chain to 6 Solutioneer accounts from collections 235 and 128."
+        },
+        {
+          "type": "Indicator",
+          "code": "D6",
+          "name": "Sustained placements (6+ months)",
+          "countingRule": "D6-placements-v1",
+          "figure": 5,
+          "unit": "placements",
+          "figureStatus": "declared",
+          "pathway": "The training prepared youth agents for paid solutions-engineering work; a placement counts once it is sustained for six months.",
+          "declaredBasis": "Declared by IXO on 15 November 2026: five Solutioneers in placements; no on-chain placement or stipend records yet.",
+          "programmeDecision": "accepted as declared"
+        }
+      ],
+      "totals": {
+        "workPackagesSupported": 1,
+        "commitmentsDelivered": 6,
+        "commitmentsInScope": 8,
+        "approvedTasks": 452,
+        "pendingTasks": 54,
+        "youthAgents": 14,
+        "payouts": []
+      }
+    },
+    "evaluation": {
+      "type": "Evaluation",
+      "protocol": "did:ixo:entity:6e6b0bb3731bdbd97b31215f1e114c24",
+      "claim": "urn:cid:bafkreiez7vmvfasmjchey2su6tvm7d4e4vea36sfdwswql6gtt3abwoyfm",
+      "collectionId": "13612",
+      "network": "mainnet",
+      "outcome": "approved",
+      "evaluatedAt": "2026-12-11T09:00:00.000+00:00"
+    },
+    "evaluator": {
+      "id": "did:ixo:ixo17s922gu2chafz9xe5c8ulmv4sh4kdrqvzx20gc",
+      "type": "Oracle"
+    },
+    "reviewer": {
+      "id": "did:ixo:ixo182uq8qkykeexqs68q5v7unxkzhp2kjj5vlak00",
+      "name": "IXO Management",
+      "affiliation": "IXO World AG",
+      "answeredAt": "2026-12-11T08:58:30.000Z",
+      "verificationMethod": "did:ixo:ixo182uq8qkykeexqs68q5v7unxkzhp2kjj5vlak00#H9MnY7bZXL2xZ5yTpo81HeSokzeRhDvagbquSuNNmgUF",
+      "type": "Reviewer",
+      "decision": "approved"
+    }
+  },
+  "evidence": [
+    {
+      "id": "urn:cid:bafkreiez7vmvfasmjchey2su6tvm7d4e4vea36sfdwswql6gtt3abwoyfm",
+      "type": ["Evidence", "LinkedClaim"],
+      "name": "Contribution claim",
+      "description": "The contribution claim this certificate was issued for, as submitted to the claim collection",
+      "collectionId": "13612",
+      "network": "mainnet"
+    },
+    {
+      "id": "https://decision-engine.ixo.earth/v1/receipts/bafkreiceg3yb5dbnuwhurmbcokqnhidwrho63wjbcrj22ult4y7ua4ctle",
+      "type": ["Evidence", "ClaimDecisionCredential"],
+      "name": "Decision receipt",
+      "description": "The decision engine's signed receipt for the approval; its CID is the verificationProof on chain",
+      "issuedBy": "did:web:decision-engine.ixo.earth",
+      "cid": "bafkreiceg3yb5dbnuwhurmbcokqnhidwrho63wjbcrj22ult4y7ua4ctle",
+      "mediaType": "application/vc+jwt",
+      "digestMultibase": "uEiBENvAejC2lj0iwInKg06B2id3t2SEUU61Rc-Y_QHBTWQ",
+      "sameAs": [
+        "https://vfs.ixo.earth/public/cid/bafkreiceg3yb5dbnuwhurmbcokqnhidwrho63wjbcrj22ult4y7ua4ctle"
+      ]
+    },
+    {
+      "id": "https://vfs.ixo.earth/public/cid/bafkreiesqd6tykfc4zafvqeoqmtleulgpaqf6loekcgae3t5xk6axwqz3m",
+      "type": ["Evidence", "ClaimReviewAttestation"],
+      "name": "Signed review",
+      "description": "The reviewer's signed answers to the review questions",
+      "issuedBy": "did:ixo:ixo182uq8qkykeexqs68q5v7unxkzhp2kjj5vlak00",
+      "cid": "bafkreiesqd6tykfc4zafvqeoqmtleulgpaqf6loekcgae3t5xk6axwqz3m",
+      "mediaType": "application/vc+jwt",
+      "digestMultibase": "uEiCSgP08KKLmQFrAjoMmslFmeCBfLcRQjAJufbq8C9oZ2w"
+    },
+    {
+      "id": "https://vfs.ixo.earth/public/cid/bafkreiddnk7drrxlnjxfedxzziqhl3i6ktdaf7xnbjoru7dhgxxagr5cqu",
+      "type": ["Evidence", "ContributionSnapshot"],
+      "name": "Contribution snapshot",
+      "description": "The figures and records the claim was made from, frozen at the as-of time",
+      "cid": "bafkreiddnk7drrxlnjxfedxzziqhl3i6ktdaf7xnbjoru7dhgxxagr5cqu",
+      "mediaType": "application/json",
+      "digestMultibase": "uEiBjar44xutqblIO-cogde0eVMYC_u0KXRp8ZzXuA0eihQ",
+      "sameAs": [
+        "https://mx.ixo.earth/_matrix/media/v3/download/mx.ixo.earth/dnefMybAwsCirXxrTsyBZqNN"
+      ]
+    }
+  ],
+  "renderMethod": [
+    {
+      "type": "SuiteRenderMethod",
+      "renderSuite": "static",
+      "name": "Printable certificate (PDF)",
+      "payload": {
+        "id": "https://vfs.ixo.earth/public/cid/bafkreicrldpwc33blshg6b5ix673fbf6nb5bwmqqtjwjycxtzznbeu4mde",
+        "mediaType": "application/pdf",
+        "digestMultibase": "uEiBRWN9hb2Fcjm8HqL-_soS-aHobMhCabJwK885aElOMGQ"
+      }
+    }
+  ]
+}
